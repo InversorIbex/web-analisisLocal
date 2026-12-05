@@ -200,6 +200,7 @@ ${IDIOMAS.map(
     <loc>${BASE}${ruta(i.code)}</loc>
     <lastmod>${hoy}</lastmod>
 ${IDIOMAS.map((o) => `    <xhtml:link rel="alternate" hreflang="${o.hreflang}" href="${BASE}${ruta(o.code)}"/>`).join("\n")}
+    <xhtml:link rel="alternate" hreflang="x-default" href="${BASE}"/>
   </url>`,
 ).join("\n")}
 </urlset>
