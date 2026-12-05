@@ -28,6 +28,8 @@ const IDIOMAS = [
   { code: "hi", hreflang: "hi", nombre: "हिन्दी", sugerencia: "हिन्दी में देखें" },
 ];
 
+const OG = { en: "en_US", es: "es_ES", "pt-br": "pt_BR", tr: "tr_TR", de: "de_DE", fr: "fr_FR", it: "it_IT", ja: "ja_JP", ko: "ko_KR", zh: "zh_CN", id: "id_ID", vi: "vi_VN", hi: "hi_IN" };
+const VERSION = "0.5.0";
 const ruta = (code) => (code === "en" ? "" : `${code}/`);
 const escapar = (texto) =>
   String(texto).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
@@ -111,18 +113,47 @@ for (const idioma of IDIOMAS) {
     (i) =>
       `          <li><a href="${raiz}${ruta(i.code) || "./"}" hreflang="${i.hreflang}" lang="${i.hreflang}"${i.code === idioma.code ? ' aria-current="page"' : ""}>${escapar(i.nombre)}</a></li>`,
   ).join("\n");
+  const preguntas = [1, 2, 3, 4, 5, 6, 7, 8, 9].map((n) => ({
+    "@type": "Question",
+    name: textos[`q${n}.q`],
+    acceptedAnswer: { "@type": "Answer", text: textos[`q${n}.a`] },
+  }));
   const jsonld = JSON.stringify({
     "@context": "https://schema.org",
-    "@type": "SoftwareApplication",
-    name: "VistaLocal",
-    applicationCategory: "FinanceApplication",
-    operatingSystem: "Windows, macOS, Linux",
-    offers: { "@type": "Offer", price: "0", priceCurrency: "USD" },
-    license: "https://www.gnu.org/licenses/gpl-3.0.html",
-    url,
-    downloadUrl: DESCARGA,
-    description: textos["meta.description"],
-    inLanguage: idioma.hreflang,
+    "@graph": [
+      {
+        "@type": "WebSite",
+        "@id": `${BASE}#web`,
+        name: "VistaLocal",
+        url,
+        inLanguage: idioma.hreflang,
+        description: textos["seo.description"],
+      },
+      {
+        "@type": "SoftwareApplication",
+        "@id": `${BASE}#app`,
+        name: "VistaLocal",
+        applicationCategory: "FinanceApplication",
+        applicationSubCategory: "Technical analysis / stock charting",
+        operatingSystem: "Windows 10, Windows 11, macOS, Linux",
+        softwareVersion: VERSION,
+        offers: { "@type": "Offer", price: "0", priceCurrency: "USD" },
+        isAccessibleForFree: true,
+        license: "https://www.gnu.org/licenses/gpl-3.0.html",
+        url,
+        downloadUrl: DESCARGA,
+        installUrl: DESCARGA,
+        screenshot: `${BASE}assets/og.png`,
+        image: `${BASE}assets/og.png`,
+        description: textos["seo.description"],
+        keywords: textos["seo.keywords"],
+        featureList: [1, 2, 3, 4, 5, 6, 7, 8, 9].map((n) => textos[`f${n}.t`]),
+        inLanguage: IDIOMAS.map((i) => i.hreflang),
+        author: { "@type": "Organization", name: "InversorIbex", url: "https://github.com/InversorIbex" },
+        codeRepository: GITHUB,
+      },
+      { "@type": "FAQPage", mainEntity: preguntas },
+    ],
   }).replace(/</g, "\\u003c");
   const valores = {
     htmlLang: idioma.hreflang,
@@ -140,6 +171,11 @@ for (const idioma of IDIOMAS) {
     if (clave === "langLinks") return enlaces;
     if (clave === "grafico") return svg;
     if (clave === "jsonld") return jsonld;
+    if (clave === "ogLocale") return OG[idioma.code];
+    if (clave === "ogAlternates")
+      return IDIOMAS.filter((i) => i.code !== idioma.code)
+        .map((i) => `  <meta property="og:locale:alternate" content="${OG[i.code]}">`)
+        .join("\n");
     if (clave === "suggestions") return sugerencias.replace(/</g, "\\u003c");
     if (clave in valores) return escapar(valores[clave]);
     if (clave in textos) return escapar(textos[clave]);
@@ -149,6 +185,12 @@ for (const idioma of IDIOMAS) {
   mkdirSync(dirname(destino), { recursive: true });
   writeFileSync(destino, html);
 }
+
+// Página 404: lleva a la portada en el idioma del navegador.
+writeFileSync(
+  join(aqui, "404.html"),
+  `<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex"><title>404 · VistaLocal</title><link rel="icon" href="/web-analisisLocal/assets/candy.svg"><link rel="stylesheet" href="/web-analisisLocal/assets/style.css"></head><body><main class="bloque final"><div class="contenedor"><div class="tarjeta"><img src="/web-analisisLocal/assets/candy.svg" alt="" width="110" height="135"><h2>404</h2><p>Oops! Candy can't find this page.</p><div class="acciones"><a class="boton principal" href="/web-analisisLocal/">🏠 VistaLocal</a></div></div></div></main></body></html>\n`,
+);
 
 const hoy = new Date().toISOString().slice(0, 10);
 const sitemap = `<?xml version="1.0" encoding="UTF-8"?>

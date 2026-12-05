@@ -62,5 +62,20 @@
   "cta.star": "Dê uma estrela",
   "footer.made": "Feito com carinho (e muitos candles) por um desenvolvedor independente.",
   "footer.license": "Software livre · GNU GPL v3.0",
-  "footer.disclaimer": "Não é recomendação de investimento. Dados de mercado de terceiros podem ter atraso ou conter erros."
+  "footer.disclaimer": "Não é recomendação de investimento. Dados de mercado de terceiros podem ter atraso ou conter erros.",
+  "seo.title": "VistaLocal · Gráficos de ações grátis e análise técnica",
+  "seo.description": "Programa gratuito de gráficos de ações e análise técnica para Windows, Mac e Linux: mais de 35 indicadores, 70 ferramentas de desenho, rastreador de ações, backtesting e alertas. Ações, ETFs, câmbio e cripto. Sem cadastro.",
+  "seo.keywords": "gráficos de ações grátis, programa de análise técnica, gráfico da bolsa, rastreador de ações, backtesting, RSI, MACD, Fibonacci, candlestick, Ibovespa, B3, day trade, cripto, código aberto",
+  "markets.title": "Ações, índices, ETFs, cripto e câmbio do mundo todo",
+  "markets.text": "Analise qualquer ativo com dados gratuitos: Ibovespa, ações da B3 como PETR4, VALE3 e ITUB4, S&P 500, Nasdaq 100, Dow Jones, DAX, Nikkei 225, além de Apple, Tesla, Bitcoin, Ethereum, dólar (USD/BRL), ouro, petróleo e milhares de outros.",
+  "tools.title": "Indicadores de análise técnica e ferramentas de desenho",
+  "tools.text": "Médias móveis (SMA, EMA, Hull, DEMA, TEMA, VWMA), IFR (RSI), RSI estocástico, MACD, Bandas de Bollinger, canais de Keltner e Donchian, ADX, Aroon, CCI, MFI, OBV, ATR, nuvem de Ichimoku, Supertrend, SAR parabólico, pontos de pivô, VWAP e VWAP ancorado, perfil de volume, cruz dourada e cruz da morte, divergências de RSI e padrões de candlestick. Desenhe linhas de tendência, canais, retrações e extensões de Fibonacci, leques de Gann, ondas de Elliott, padrões harmônicos (XABCD, Cypher, ABCD), forquilhas e posições compradas e vendidas.",
+  "q6.q": "Qual é o melhor programa grátis de gráficos de ações?",
+  "q6.a": "Se você quer gráficos profissionais sem pagar nem se cadastrar, o VistaLocal oferece vários gráficos ao mesmo tempo, mais de 35 indicadores, rastreador de ações, backtesting e alertas de graça, rodando no seu próprio computador. Por ser código aberto, vai continuar grátis.",
+  "q7.q": "Funciona para cripto, forex, ETFs e futuros?",
+  "q7.a": "Sim. Além de ações e índices você pode ver ETFs, pares de moedas, Bitcoin e outras criptomoedas, commodities e futuros, do gráfico de 1 minuto ao mensal.",
+  "q8.q": "O VistaLocal é uma corretora? Posso operar pelo app?",
+  "q8.a": "Não. O VistaLocal é um programa de análise: não guarda dinheiro nem envia ordens. Analise com o VistaLocal e opere na corretora que preferir.",
+  "q9.q": "Funciona no Mac e no Linux?",
+  "q9.a": "Sim. Há instaladores para Windows 10/11, macOS (Intel e Apple Silicon) e Linux (AppImage, .deb e .rpm)."
 }

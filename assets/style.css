@@ -186,6 +186,10 @@ section.bloque { padding: 70px 0; }
 .c1 { background: var(--rosa); } .c2 { background: var(--menta); } .c3 { background: var(--lavanda); }
 .c4 { background: var(--cielo); } .c5 { background: var(--limon); }
 
+/* Mercados y herramientas */
+.seo-doble { display: grid; grid-template-columns: 1fr 1fr; gap: 22px; }
+.seo-doble h2 { font-size: 24px; margin: 0 0 10px; font-weight: 900; }
+
 /* Pasos */
 .pasos { display: grid; grid-template-columns: repeat(4, 1fr); gap: 22px; counter-reset: paso; }
 .paso { position: relative; padding-top: 34px; }
@@ -270,7 +274,7 @@ footer.pie p { margin: 6px 0; }
   .bocadillo { left: 92px; bottom: -64px; }
 }
 @media (max-width: 600px) {
-  .rejilla, .pasos { grid-template-columns: 1fr; }
+  .rejilla, .pasos, .seo-doble { grid-template-columns: 1fr; }
   .franja { grid-template-columns: 1fr; text-align: center; padding: 28px; }
   .cabecera .marca span { display: none; }
 }

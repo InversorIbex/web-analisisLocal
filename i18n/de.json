@@ -62,5 +62,20 @@
   "cta.star": "Einen Stern geben",
   "footer.made": "Mit Liebe (und vielen Kerzen) von einem unabhängigen Entwickler gemacht.",
   "footer.license": "Freie Software · GNU GPL v3.0",
-  "footer.disclaimer": "Keine Anlageberatung. Marktdaten von Drittanbietern können verzögert sein oder Fehler enthalten."
+  "footer.disclaimer": "Keine Anlageberatung. Marktdaten von Drittanbietern können verzögert sein oder Fehler enthalten.",
+  "seo.title": "VistaLocal · Kostenlose Chartsoftware für Aktien & Charttechnik",
+  "seo.description": "Kostenlose Chartsoftware für technische Analyse unter Windows, Mac und Linux: 35+ Indikatoren, 70+ Zeichenwerkzeuge, Aktienscreener, Backtesting und Alarme. Aktien, ETFs, Devisen und Krypto. Ohne Anmeldung.",
+  "seo.keywords": "kostenlose Chartsoftware, Charttechnik Software, Aktien Charts kostenlos, technische Analyse, Aktienscreener, Backtesting, RSI, MACD, Fibonacci, Candlestick Charts, DAX, Trading, Krypto Charts, Open Source",
+  "markets.title": "Aktien, Indizes, ETFs, Krypto und Devisen aus aller Welt",
+  "markets.text": "Analysiere jedes Symbol mit kostenlosen Daten: DAX 40, MDAX, TecDAX, Euro Stoxx 50, ATX, SMI, S&P 500, Nasdaq 100, Dow Jones, Nikkei 225, dazu SAP, Siemens, Allianz, Apple, Tesla, Bitcoin, EUR/USD, Gold, Öl und Tausende mehr.",
+  "tools.title": "Indikatoren und Zeichenwerkzeuge für die Charttechnik",
+  "tools.text": "Gleitende Durchschnitte (SMA, EMA, Hull, DEMA, TEMA, VWMA), RSI, Stochastic RSI, MACD, Bollinger-Bänder, Keltner- und Donchian-Kanäle, ADX, Aroon, CCI, MFI, OBV, ATR, Ichimoku-Wolke, Supertrend, Parabolic SAR, Pivotpunkte, VWAP und verankerter VWAP, Volumenprofil, Golden Cross und Death Cross, RSI-Divergenzen und Candlestick-Muster. Zeichne Trendlinien, Kanäle, Fibonacci-Retracements und -Extensions, Gann-Fächer, Elliott-Wellen, harmonische Muster (XABCD, Cypher, ABCD), Pitchforks und Long-/Short-Positionen.",
+  "q6.q": "Was ist die beste kostenlose Chartsoftware für Aktien?",
+  "q6.a": "Wer professionelle Charts ohne Kosten und ohne Konto möchte, bekommt mit VistaLocal mehrere Charts gleichzeitig, 35+ Indikatoren, einen Aktienscreener, Backtesting und Alarme gratis – direkt auf dem eigenen Computer. Als Open Source bleibt es kostenlos.",
+  "q7.q": "Funktioniert es auch für Krypto, Forex, ETFs und Futures?",
+  "q7.a": "Ja. Neben Aktien und Indizes kannst du ETFs, Währungspaare, Bitcoin und andere Kryptowährungen, Rohstoffe und Futures analysieren – vom 1-Minuten- bis zum Monatschart.",
+  "q8.q": "Ist VistaLocal ein Broker? Kann ich damit handeln?",
+  "q8.a": "Nein. VistaLocal ist eine Analysesoftware: Es verwahrt kein Geld und sendet keine Orders. Analysiere mit VistaLocal und handle bei einem Broker deiner Wahl.",
+  "q9.q": "Läuft es auf Mac und Linux?",
+  "q9.a": "Ja. Es gibt Installer für Windows 10/11, macOS (Intel und Apple Silicon) und Linux (AppImage, .deb und .rpm)."
 }

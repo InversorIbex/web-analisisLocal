@@ -62,5 +62,20 @@
   "cta.star": "Give it a star",
   "footer.made": "Made with love (and lots of candlesticks) by an independent developer.",
   "footer.license": "Free software · GNU GPL v3.0",
-  "footer.disclaimer": "Not investment advice. Market data from third-party providers may be delayed or contain errors."
+  "footer.disclaimer": "Not investment advice. Market data from third-party providers may be delayed or contain errors.",
+  "seo.title": "VistaLocal · Free stock charting & technical analysis software",
+  "seo.description": "Free stock charts and technical analysis software for Windows, Mac and Linux. 35+ indicators, 70+ drawing tools, stock screener, backtesting and alerts for stocks, ETFs, forex and crypto. No account.",
+  "seo.keywords": "free stock charting software, technical analysis software, stock charts, trading charts, stock screener, backtesting, RSI, MACD, Fibonacci, candlestick charts, crypto charts, forex charts, open source",
+  "markets.title": "Stocks, indices, ETFs, crypto and forex from around the world",
+  "markets.text": "Chart any symbol with free data: S&P 500, Nasdaq 100, Dow Jones, Russell 2000, FTSE 100, DAX 40, CAC 40, IBEX 35, FTSE MIB, Nikkei 225, Hang Seng, Bovespa, Nifty 50, plus Apple, Tesla, Nvidia, Bitcoin, Ethereum, EUR/USD, gold, oil and thousands more.",
+  "tools.title": "Technical analysis indicators and drawing tools",
+  "tools.text": "Moving averages (SMA, EMA, Hull, DEMA, TEMA, VWMA), RSI, Stochastic RSI, MACD, Bollinger Bands, Keltner and Donchian channels, ADX, Aroon, CCI, MFI, OBV, ATR, Ichimoku cloud, Supertrend, Parabolic SAR, pivot points, VWAP and anchored VWAP, volume profile, golden and death cross, RSI divergences and candlestick patterns. Draw trend lines, channels, Fibonacci retracements and extensions, Gann fans, Elliott waves, harmonic patterns (XABCD, Cypher, ABCD), pitchforks and long/short positions.",
+  "q6.q": "What is the best free stock charting software?",
+  "q6.a": "If you want professional charts without paying or creating an account, VistaLocal gives you multi-chart layouts, 35+ indicators, a stock screener, backtesting and alerts for free, and it runs on your own computer. Being open source, it will stay free.",
+  "q7.q": "Does it work for crypto, forex, ETFs and futures?",
+  "q7.a": "Yes. Besides stocks and indices you can chart ETFs, currency pairs, Bitcoin and other cryptocurrencies, commodities and futures, from 1-minute to monthly timeframes.",
+  "q8.q": "Is VistaLocal a broker? Can I place trades?",
+  "q8.a": "No. VistaLocal is analysis software: it does not hold money or send orders. Analyse with VistaLocal and trade with the broker of your choice.",
+  "q9.q": "Does it work on Mac and Linux?",
+  "q9.a": "Yes. There are installers for Windows 10/11, macOS (Intel and Apple Silicon) and Linux (AppImage, .deb and .rpm)."
 }

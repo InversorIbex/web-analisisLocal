@@ -62,5 +62,20 @@
   "cta.star": "Donner une étoile",
   "footer.made": "Fait avec amour (et beaucoup de chandeliers) par un développeur indépendant.",
   "footer.license": "Logiciel libre · GNU GPL v3.0",
-  "footer.disclaimer": "Ceci n'est pas un conseil en investissement. Les données de marché de tiers peuvent être retardées ou contenir des erreurs."
+  "footer.disclaimer": "Ceci n'est pas un conseil en investissement. Les données de marché de tiers peuvent être retardées ou contenir des erreurs.",
+  "seo.title": "VistaLocal · Logiciel gratuit d'analyse technique et graphiques boursiers",
+  "seo.description": "Logiciel gratuit d'analyse technique et de graphiques boursiers pour Windows, Mac et Linux : 35+ indicateurs, 70+ outils de dessin, screener d'actions, backtesting et alertes. Actions, ETF, forex et crypto. Sans inscription.",
+  "seo.keywords": "logiciel analyse technique gratuit, graphiques boursiers, graphique bourse gratuit, screener actions, backtesting, RSI, MACD, Fibonacci, chandeliers japonais, CAC 40, trading, crypto, forex, open source",
+  "markets.title": "Actions, indices, ETF, crypto et devises du monde entier",
+  "markets.text": "Analysez n'importe quel actif avec des données gratuites : CAC 40, SBF 120, Euro Stoxx 50, DAX, SMI, S&P 500, Nasdaq 100, Dow Jones, Nikkei 225, ainsi que LVMH, TotalEnergies, Airbus, Apple, Tesla, Bitcoin, EUR/USD, or, pétrole et des milliers d'autres.",
+  "tools.title": "Indicateurs d'analyse technique et outils de dessin",
+  "tools.text": "Moyennes mobiles (SMA, EMA, Hull, DEMA, TEMA, VWMA), RSI, RSI stochastique, MACD, bandes de Bollinger, canaux de Keltner et Donchian, ADX, Aroon, CCI, MFI, OBV, ATR, nuage Ichimoku, Supertrend, SAR parabolique, points pivots, VWAP et VWAP ancré, profil de volume, croix dorée et croix de la mort, divergences RSI et figures en chandeliers japonais. Tracez lignes de tendance, canaux, retracements et extensions de Fibonacci, éventails de Gann, vagues d'Elliott, figures harmoniques (XABCD, Cypher, ABCD), fourchettes et positions longues ou courtes.",
+  "q6.q": "Quel est le meilleur logiciel gratuit de graphiques boursiers ?",
+  "q6.a": "Si vous voulez des graphiques professionnels sans payer ni créer de compte, VistaLocal offre plusieurs graphiques à la fois, 35+ indicateurs, un screener d'actions, du backtesting et des alertes gratuitement, directement sur votre ordinateur. Open source, il restera gratuit.",
+  "q7.q": "Fonctionne-t-il pour la crypto, le forex, les ETF et les futures ?",
+  "q7.a": "Oui. En plus des actions et indices, vous pouvez analyser ETF, paires de devises, Bitcoin et autres cryptomonnaies, matières premières et futures, du graphique 1 minute au mensuel.",
+  "q8.q": "VistaLocal est-il un courtier ? Puis-je passer des ordres ?",
+  "q8.a": "Non. VistaLocal est un logiciel d'analyse : il ne détient pas d'argent et n'envoie pas d'ordres. Analysez avec VistaLocal et passez vos ordres chez le courtier de votre choix.",
+  "q9.q": "Fonctionne-t-il sur Mac et Linux ?",
+  "q9.a": "Oui. Il existe des installateurs pour Windows 10/11, macOS (Intel et Apple Silicon) et Linux (AppImage, .deb et .rpm)."
 }

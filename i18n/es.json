@@ -62,5 +62,20 @@
   "cta.star": "Dale una estrella",
   "footer.made": "Hecho con cariño (y muchas velas japonesas) por un desarrollador independiente.",
   "footer.license": "Software libre · GNU GPL v3.0",
-  "footer.disclaimer": "No es asesoramiento financiero. Los datos de mercado de terceros pueden llegar con retraso o contener errores."
+  "footer.disclaimer": "No es asesoramiento financiero. Los datos de mercado de terceros pueden llegar con retraso o contener errores.",
+  "seo.title": "VistaLocal · Programa gratis de gráficos de bolsa y análisis técnico",
+  "seo.description": "Programa gratuito de análisis técnico y gráficos de bolsa para Windows, Mac y Linux: más de 35 indicadores, 70 herramientas de dibujo, escáner de acciones, backtesting y alertas. Acciones, ETF, divisas y cripto. Sin registro.",
+  "seo.keywords": "programa análisis técnico gratis, gráficos de bolsa, gráficos de trading, escáner de acciones, backtesting, RSI, MACD, Fibonacci, velas japonesas, IBEX 35, bolsa, trading, cripto, código abierto",
+  "markets.title": "Acciones, índices, ETF, cripto y divisas de todo el mundo",
+  "markets.text": "Analiza cualquier valor con datos gratuitos: IBEX 35, S&P 500, Nasdaq 100, Dow Jones, Euro Stoxx 50, DAX 40, CAC 40, FTSE MIB, Bovespa, IPC de México, Merval, Nikkei 225, además de Santander, Inditex, Iberdrola, Apple, Tesla, Bitcoin, EUR/USD, oro, petróleo y miles más.",
+  "tools.title": "Indicadores de análisis técnico y herramientas de dibujo",
+  "tools.text": "Medias móviles (SMA, EMA, Hull, DEMA, TEMA, VWMA), RSI, RSI estocástico, MACD, bandas de Bollinger, canales de Keltner y Donchian, ADX, Aroon, CCI, MFI, OBV, ATR, nube de Ichimoku, Supertrend, SAR parabólico, puntos pivote, VWAP y VWAP anclado, perfil de volumen, cruce dorado y cruce de la muerte, divergencias RSI y patrones de velas japonesas. Dibuja líneas de tendencia, canales, retrocesos y extensiones de Fibonacci, abanicos de Gann, ondas de Elliott, patrones armónicos (XABCD, Cypher, ABCD), horquillas y posiciones largas y cortas.",
+  "q6.q": "¿Cuál es el mejor programa gratis de gráficos de bolsa?",
+  "q6.a": "Si buscas gráficos profesionales sin pagar ni registrarte, VistaLocal te da varios gráficos a la vez, más de 35 indicadores, escáner de acciones, backtesting y alertas gratis, y funciona en tu propio ordenador. Al ser código abierto, seguirá siendo gratis.",
+  "q7.q": "¿Sirve para cripto, divisas (forex), ETF y futuros?",
+  "q7.a": "Sí. Además de acciones e índices puedes ver ETF, pares de divisas, Bitcoin y otras criptomonedas, materias primas y futuros, desde gráficos de 1 minuto hasta mensuales.",
+  "q8.q": "¿VistaLocal es un bróker? ¿Puedo operar desde la app?",
+  "q8.a": "No. VistaLocal es un programa de análisis: no guarda dinero ni envía órdenes. Analiza con VistaLocal y opera con el bróker que prefieras.",
+  "q9.q": "¿Funciona en Mac y Linux?",
+  "q9.a": "Sí. Hay instaladores para Windows 10/11, macOS (Intel y Apple Silicon) y Linux (AppImage, .deb y .rpm)."
 }

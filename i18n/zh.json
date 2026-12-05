@@ -62,5 +62,20 @@
   "cta.star": "点个星星",
   "footer.made": "由一位独立开发者用爱（和许多 K 线）制作。",
   "footer.license": "自由软件 · GNU GPL v3.0",
-  "footer.disclaimer": "不构成投资建议。第三方市场数据可能存在延迟或错误。"
+  "footer.disclaimer": "不构成投资建议。第三方市场数据可能存在延迟或错误。",
+  "seo.title": "VistaLocal · 免费股票图表与技术分析软件",
+  "seo.description": "适用于 Windows、Mac 和 Linux 的免费股票图表和技术分析软件：35 种以上指标、70 多种画图工具、选股器、回测和提醒。支持股票、ETF、外汇和加密货币。无需注册。",
+  "seo.keywords": "免费股票图表软件, 技术分析软件, 股票K线图, 炒股软件 免费, 选股器, 回测, RSI, MACD, 斐波那契, K线形态, 沪深300, 港股, 美股, 加密货币行情, 开源",
+  "markets.title": "全球股票、指数、ETF、加密货币和外汇",
+  "markets.text": "用免费数据分析任何品种：沪深300、上证指数、恒生指数、腾讯、阿里巴巴、贵州茅台、标普500、纳斯达克100、道琼斯、日经225，以及 Apple、Tesla、比特币、以太坊、美元兑人民币、黄金、原油等数千个品种。",
+  "tools.title": "技术分析指标和画图工具",
+  "tools.text": "移动平均线（SMA、EMA、Hull、DEMA、TEMA、VWMA）、RSI、随机 RSI、MACD、布林带、肯特纳通道和唐奇安通道、ADX、阿隆、CCI、MFI、OBV、ATR、一目均衡表、超级趋势、抛物线 SAR、枢轴点、VWAP 和锚定 VWAP、成交量分布、金叉和死叉、RSI 背离以及K线形态。可绘制趋势线、通道、斐波那契回撤和扩展、江恩扇形、艾略特波浪、谐波形态（XABCD、Cypher、ABCD）、音叉线以及多空仓位。",
+  "q6.q": "最好的免费股票图表软件是什么？",
+  "q6.a": "如果你想要专业图表又不想付费或注册，VistaLocal 免费提供多图表、35 种以上指标、选股器、回测和提醒，并在你自己的电脑上运行。它是开源软件，会一直免费。",
+  "q7.q": "支持加密货币、外汇、ETF 和期货吗？",
+  "q7.a": "支持。除股票和指数外，还可以分析 ETF、货币对、比特币等加密货币、大宗商品和期货，周期从 1 分钟到月线。",
+  "q8.q": "VistaLocal 是券商吗？能在应用里交易吗？",
+  "q8.a": "不是。VistaLocal 是分析软件，不保管资金，也不发送订单。用 VistaLocal 分析，在你选择的券商交易。",
+  "q9.q": "支持 Mac 和 Linux 吗？",
+  "q9.a": "支持。提供 Windows 10/11、macOS（Intel 和 Apple Silicon）以及 Linux（AppImage、.deb 和 .rpm）安装包。"
 }

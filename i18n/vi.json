@@ -62,5 +62,20 @@
   "cta.star": "Tặng một sao",
   "footer.made": "Được làm bằng cả tấm lòng (và rất nhiều nến) bởi một lập trình viên độc lập.",
   "footer.license": "Phần mềm tự do · GNU GPL v3.0",
-  "footer.disclaimer": "Không phải lời khuyên đầu tư. Dữ liệu thị trường từ bên thứ ba có thể bị trễ hoặc có sai sót."
+  "footer.disclaimer": "Không phải lời khuyên đầu tư. Dữ liệu thị trường từ bên thứ ba có thể bị trễ hoặc có sai sót.",
+  "seo.title": "VistaLocal · Phần mềm biểu đồ chứng khoán & phân tích kỹ thuật miễn phí",
+  "seo.description": "Phần mềm biểu đồ chứng khoán và phân tích kỹ thuật miễn phí cho Windows, Mac và Linux: hơn 35 chỉ báo, 70 công cụ vẽ, bộ lọc cổ phiếu, backtest và cảnh báo. Cổ phiếu, ETF, forex và tiền mã hóa. Không cần đăng ký.",
+  "seo.keywords": "phần mềm biểu đồ chứng khoán miễn phí, phần mềm phân tích kỹ thuật, biểu đồ cổ phiếu, bộ lọc cổ phiếu, backtest, RSI, MACD, Fibonacci, nến Nhật, VN-Index, đầu tư chứng khoán, biểu đồ coin, forex, mã nguồn mở",
+  "markets.title": "Cổ phiếu, chỉ số, ETF, tiền mã hóa và ngoại hối toàn cầu",
+  "markets.text": "Phân tích mọi mã với dữ liệu miễn phí: VN-Index, VN30, các mã như FPT, VNM, VCB, S&P 500, Nasdaq 100, Dow Jones, Nikkei 225, cùng Apple, Tesla, Bitcoin, Ethereum, USD/VND, vàng, dầu và hàng nghìn mã khác.",
+  "tools.title": "Chỉ báo phân tích kỹ thuật và công cụ vẽ",
+  "tools.text": "Đường trung bình động (SMA, EMA, Hull, DEMA, TEMA, VWMA), RSI, Stochastic RSI, MACD, dải Bollinger, kênh Keltner và Donchian, ADX, Aroon, CCI, MFI, OBV, ATR, mây Ichimoku, Supertrend, Parabolic SAR, điểm pivot, VWAP và VWAP neo, hồ sơ khối lượng, giao cắt vàng và giao cắt tử thần, phân kỳ RSI và mô hình nến Nhật. Vẽ đường xu hướng, kênh giá, Fibonacci thoái lui và mở rộng, quạt Gann, sóng Elliott, mô hình harmonic (XABCD, Cypher, ABCD), chĩa ba và vị thế mua/bán.",
+  "q6.q": "Phần mềm biểu đồ chứng khoán miễn phí nào tốt nhất?",
+  "q6.a": "Nếu bạn muốn biểu đồ chuyên nghiệp mà không phải trả tiền hay đăng ký, VistaLocal cho bạn nhiều biểu đồ cùng lúc, hơn 35 chỉ báo, bộ lọc cổ phiếu, backtest và cảnh báo miễn phí, chạy ngay trên máy tính của bạn. Là mã nguồn mở nên sẽ luôn miễn phí.",
+  "q7.q": "Có dùng được cho tiền mã hóa, forex, ETF và hợp đồng tương lai không?",
+  "q7.a": "Có. Ngoài cổ phiếu và chỉ số, bạn có thể phân tích ETF, cặp tiền tệ, Bitcoin và các đồng tiền mã hóa khác, hàng hóa và hợp đồng tương lai, từ khung 1 phút đến khung tháng.",
+  "q8.q": "VistaLocal có phải công ty chứng khoán không? Có đặt lệnh được không?",
+  "q8.a": "Không. VistaLocal là phần mềm phân tích: không giữ tiền và không gửi lệnh. Hãy phân tích bằng VistaLocal và giao dịch tại công ty chứng khoán bạn chọn.",
+  "q9.q": "Có chạy trên Mac và Linux không?",
+  "q9.a": "Có. Có bộ cài cho Windows 10/11, macOS (Intel và Apple Silicon) và Linux (AppImage, .deb và .rpm)."
 }

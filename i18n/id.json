@@ -62,5 +62,20 @@
   "cta.star": "Beri bintang",
   "footer.made": "Dibuat dengan cinta (dan banyak candlestick) oleh pengembang independen.",
   "footer.license": "Perangkat lunak bebas · GNU GPL v3.0",
-  "footer.disclaimer": "Bukan saran investasi. Data pasar pihak ketiga bisa tertunda atau mengandung kesalahan."
+  "footer.disclaimer": "Bukan saran investasi. Data pasar pihak ketiga bisa tertunda atau mengandung kesalahan.",
+  "seo.title": "VistaLocal · Aplikasi grafik saham & analisis teknikal gratis",
+  "seo.description": "Aplikasi grafik saham dan analisis teknikal gratis untuk Windows, Mac, dan Linux: 35+ indikator, 70+ alat gambar, screener saham, backtest, dan peringatan. Saham, ETF, forex, dan kripto. Tanpa daftar.",
+  "seo.keywords": "aplikasi grafik saham gratis, software analisis teknikal, grafik saham, screener saham, backtest, RSI, MACD, Fibonacci, candlestick, IHSG, trading saham, grafik kripto, forex, open source",
+  "markets.title": "Saham, indeks, ETF, kripto, dan forex dari seluruh dunia",
+  "markets.text": "Analisis simbol apa pun dengan data gratis: IHSG, LQ45, BBCA, BBRI, TLKM, S&P 500, Nasdaq 100, Dow Jones, Nikkei 225, juga Apple, Tesla, Bitcoin, Ethereum, USD/IDR, emas, minyak, dan ribuan lainnya.",
+  "tools.title": "Indikator analisis teknikal dan alat gambar",
+  "tools.text": "Moving average (SMA, EMA, Hull, DEMA, TEMA, VWMA), RSI, Stochastic RSI, MACD, Bollinger Bands, kanal Keltner dan Donchian, ADX, Aroon, CCI, MFI, OBV, ATR, awan Ichimoku, Supertrend, Parabolic SAR, pivot point, VWAP dan anchored VWAP, volume profile, golden cross dan death cross, divergensi RSI, serta pola candlestick. Gambar garis tren, kanal, retracement dan ekstensi Fibonacci, kipas Gann, gelombang Elliott, pola harmonik (XABCD, Cypher, ABCD), pitchfork, serta posisi long dan short.",
+  "q6.q": "Apa aplikasi grafik saham gratis terbaik?",
+  "q6.a": "Kalau kamu ingin grafik profesional tanpa bayar dan tanpa daftar, VistaLocal memberi banyak grafik sekaligus, 35+ indikator, screener saham, backtest, dan peringatan gratis, langsung di komputermu. Karena open source, aplikasi ini akan tetap gratis.",
+  "q7.q": "Apakah bisa untuk kripto, forex, ETF, dan futures?",
+  "q7.a": "Bisa. Selain saham dan indeks, kamu bisa menganalisis ETF, pasangan mata uang, Bitcoin dan kripto lain, komoditas, serta futures, dari timeframe 1 menit sampai bulanan.",
+  "q8.q": "Apakah VistaLocal itu broker? Bisakah bertransaksi dari aplikasi?",
+  "q8.a": "Tidak. VistaLocal adalah software analisis: tidak menyimpan uang dan tidak mengirim order. Analisis dengan VistaLocal dan bertransaksilah di broker pilihanmu.",
+  "q9.q": "Apakah berjalan di Mac dan Linux?",
+  "q9.a": "Ya. Tersedia installer untuk Windows 10/11, macOS (Intel dan Apple Silicon), dan Linux (AppImage, .deb, dan .rpm)."
 }

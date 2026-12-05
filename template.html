@@ -3,16 +3,30 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>{{meta.title}}</title>
-  <meta name="description" content="{{meta.description}}">
+  <title>{{seo.title}}</title>
+  <meta name="description" content="{{seo.description}}">
+  <meta name="keywords" content="{{seo.keywords}}">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+  <meta name="author" content="VistaLocal">
+  <meta name="theme-color" content="#ff6fa5">
   <link rel="canonical" href="{{url}}">
 {{alternates}}
   <meta property="og:type" content="website">
-  <meta property="og:title" content="{{meta.title}}">
-  <meta property="og:description" content="{{meta.description}}">
+  <meta property="og:site_name" content="VistaLocal">
+  <meta property="og:locale" content="{{ogLocale}}">
+{{ogAlternates}}
+  <meta property="og:title" content="{{seo.title}}">
+  <meta property="og:description" content="{{seo.description}}">
   <meta property="og:url" content="{{url}}">
   <meta property="og:image" content="{{base}}assets/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="{{seo.title}}">
   <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="{{seo.title}}">
+  <meta name="twitter:description" content="{{seo.description}}">
+  <meta name="twitter:image" content="{{base}}assets/og.png">
+  <link rel="apple-touch-icon" href="{{root}}assets/icono-180.png">
   <link rel="icon" href="{{root}}assets/candy.svg" type="image/svg+xml">
   <link rel="stylesheet" href="{{root}}assets/style.css">
   <script type="application/ld+json">{{jsonld}}</script>
@@ -20,7 +34,7 @@
 <body>
   <header class="cabecera">
     <div class="contenedor">
-      <a class="marca" href="{{root}}{{langPath}}"><img src="{{root}}assets/candy.svg" alt=""><span>VistaLocal</span></a>
+      <a class="marca" href="{{root}}{{langPath}}"><img src="{{root}}assets/candy.svg" alt="" width="36" height="44"><span>VistaLocal</span></a>
       <nav class="menu" aria-label="{{nav.label}}">
         <a href="#features">{{nav.features}}</a>
         <a href="#how">{{nav.how}}</a>
@@ -54,7 +68,7 @@
             <div class="barra"><i></i><i></i><i></i><span>VistaLocal · AAPL · 1D</span></div>
             {{grafico}}
           </div>
-          <img class="candy-portada" src="{{root}}assets/candy.svg" alt="{{hero.mascotAlt}}">
+          <img class="candy-portada" src="{{root}}assets/candy.svg" alt="{{hero.mascotAlt}}" width="130" height="160">
           <div class="bocadillo">{{hero.bubble}}</div>
         </div>
       </div>
@@ -76,6 +90,15 @@
           <article class="tarjeta"><div class="icono c2">⏪</div><h3>{{f7.t}}</h3><p>{{f7.d}}</p></article>
           <article class="tarjeta"><div class="icono c3">🌍</div><h3>{{f8.t}}</h3><p>{{f8.d}}</p></article>
           <article class="tarjeta"><div class="icono c4">💾</div><h3>{{f9.t}}</h3><p>{{f9.d}}</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="bloque" id="markets">
+      <div class="contenedor">
+        <div class="seo-doble">
+          <article class="tarjeta"><div class="icono c3">🌍</div><h2>{{markets.title}}</h2><p>{{markets.text}}</p></article>
+          <article class="tarjeta"><div class="icono c2">📈</div><h2>{{tools.title}}</h2><p>{{tools.text}}</p></article>
         </div>
       </div>
     </section>
@@ -116,6 +139,10 @@
           <details class="pregunta"><summary>{{q3.q}}</summary><p>{{q3.a}}</p></details>
           <details class="pregunta"><summary>{{q4.q}}</summary><p>{{q4.a}}</p></details>
           <details class="pregunta"><summary>{{q5.q}}</summary><p>{{q5.a}}</p></details>
+          <details class="pregunta"><summary>{{q6.q}}</summary><p>{{q6.a}}</p></details>
+          <details class="pregunta"><summary>{{q7.q}}</summary><p>{{q7.a}}</p></details>
+          <details class="pregunta"><summary>{{q8.q}}</summary><p>{{q8.a}}</p></details>
+          <details class="pregunta"><summary>{{q9.q}}</summary><p>{{q9.a}}</p></details>
         </div>
       </div>
     </section>
@@ -123,7 +150,7 @@
     <section class="bloque final">
       <div class="contenedor">
         <div class="tarjeta">
-          <img src="{{root}}assets/candy.svg" alt="">
+          <img src="{{root}}assets/candy.svg" alt="" width="110" height="135" loading="lazy">
           <h2>{{cta.title}}</h2>
           <p>{{cta.text}}</p>
           <div class="acciones">

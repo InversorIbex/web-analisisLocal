@@ -62,5 +62,20 @@
   "cta.star": "Yıldız verin",
   "footer.made": "Bağımsız bir geliştirici tarafından sevgiyle (ve bolca mumla) yapıldı.",
   "footer.license": "Özgür yazılım · GNU GPL v3.0",
-  "footer.disclaimer": "Yatırım tavsiyesi değildir. Üçüncü taraf piyasa verileri gecikmeli olabilir veya hata içerebilir."
+  "footer.disclaimer": "Yatırım tavsiyesi değildir. Üçüncü taraf piyasa verileri gecikmeli olabilir veya hata içerebilir.",
+  "seo.title": "VistaLocal · Ücretsiz borsa grafik ve teknik analiz programı",
+  "seo.description": "Windows, Mac ve Linux için ücretsiz borsa grafik ve teknik analiz programı: 35+ gösterge, 70+ çizim aracı, hisse tarayıcı, backtest ve alarmlar. Hisse, ETF, döviz ve kripto. Üyelik gerekmez.",
+  "seo.keywords": "ücretsiz borsa grafik programı, teknik analiz programı, hisse senedi grafikleri, BIST 100, hisse tarayıcı, backtest, RSI, MACD, Fibonacci, mum grafik, kripto, forex, açık kaynak",
+  "markets.title": "Dünyanın dört bir yanından hisse, endeks, ETF, kripto ve döviz",
+  "markets.text": "Ücretsiz verilerle her sembolü analiz edin: BIST 100, THYAO, ASELS, GARAN gibi Borsa İstanbul hisseleri, S&P 500, Nasdaq 100, Dow Jones, DAX, ayrıca Apple, Tesla, Bitcoin, Ethereum, USD/TRY, altın, petrol ve binlercesi.",
+  "tools.title": "Teknik analiz göstergeleri ve çizim araçları",
+  "tools.text": "Hareketli ortalamalar (SMA, EMA, Hull, DEMA, TEMA, VWMA), RSI, Stokastik RSI, MACD, Bollinger Bantları, Keltner ve Donchian kanalları, ADX, Aroon, CCI, MFI, OBV, ATR, Ichimoku bulutu, Supertrend, Parabolic SAR, pivot noktaları, VWAP ve sabitlenmiş VWAP, hacim profili, altın kesişim ve ölüm kesişimi, RSI uyumsuzlukları ve mum formasyonları. Trend çizgileri, kanallar, Fibonacci düzeltme ve uzantıları, Gann yelpazeleri, Elliott dalgaları, harmonik formasyonlar (XABCD, Cypher, ABCD), çatallar ve uzun/kısa pozisyonlar çizin.",
+  "q6.q": "En iyi ücretsiz borsa grafik programı hangisi?",
+  "q6.a": "Ödeme yapmadan ve hesap açmadan profesyonel grafikler istiyorsanız, VistaLocal çoklu grafik, 35+ gösterge, hisse tarayıcı, backtest ve alarmları ücretsiz sunar ve kendi bilgisayarınızda çalışır. Açık kaynak olduğu için ücretsiz kalacak.",
+  "q7.q": "Kripto, forex, ETF ve vadeli işlemler için çalışır mı?",
+  "q7.a": "Evet. Hisse ve endekslerin yanı sıra ETF'leri, döviz çiftlerini, Bitcoin ve diğer kripto paraları, emtiaları ve vadelileri 1 dakikalıktan aylığa kadar inceleyebilirsiniz.",
+  "q8.q": "VistaLocal bir aracı kurum mu? Uygulamadan işlem yapabilir miyim?",
+  "q8.a": "Hayır. VistaLocal bir analiz programıdır: para tutmaz ve emir göndermez. VistaLocal ile analiz edin, istediğiniz aracı kurumla işlem yapın.",
+  "q9.q": "Mac ve Linux'ta çalışır mı?",
+  "q9.a": "Evet. Windows 10/11, macOS (Intel ve Apple Silicon) ve Linux (AppImage, .deb ve .rpm) için kurulum dosyaları var."
 }
