@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://inversoribex.github.io/web-analisisLocal/sitemap.xml

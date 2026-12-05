@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="{{htmlLang}}" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{meta.title}}</title>
+  <meta name="description" content="{{meta.description}}">
+  <link rel="canonical" href="{{url}}">
+{{alternates}}
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="{{meta.title}}">
+  <meta property="og:description" content="{{meta.description}}">
+  <meta property="og:url" content="{{url}}">
+  <meta property="og:image" content="{{base}}assets/og.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="{{root}}assets/candy.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="{{root}}assets/style.css">
+  <script type="application/ld+json">{{jsonld}}</script>
+</head>
+<body>
+  <header class="cabecera">
+    <div class="contenedor">
+      <a class="marca" href="{{root}}{{langPath}}"><img src="{{root}}assets/candy.svg" alt=""><span>VistaLocal</span></a>
+      <nav class="menu" aria-label="{{nav.label}}">
+        <a href="#features">{{nav.features}}</a>
+        <a href="#how">{{nav.how}}</a>
+        <a href="#faq">{{nav.faq}}</a>
+        <a href="{{github}}">GitHub</a>
+      </nav>
+      <details class="idiomas">
+        <summary>🌐 {{langName}}</summary>
+        <ul>
+{{langLinks}}
+        </ul>
+      </details>
+    </div>
+  </header>
+
+  <main>
+    <section class="portada">
+      <div class="contenedor">
+        <div>
+          <span class="etiqueta">✨ {{hero.badge}}</span>
+          <h1>{{hero.title1}} <span class="resalte">{{hero.title2}}</span></h1>
+          <p class="sub">{{hero.subtitle}}</p>
+          <div class="acciones">
+            <a class="boton principal" href="{{download}}">⬇️ {{hero.download}}</a>
+            <a class="boton secundario" href="{{github}}">⭐ {{hero.github}}</a>
+          </div>
+          <p class="nota">🪟 Windows · 🍎 macOS · 🐧 Linux · {{hero.note}}</p>
+        </div>
+        <div class="escena">
+          <div class="ventana">
+            <div class="barra"><i></i><i></i><i></i><span>VistaLocal · AAPL · 1D</span></div>
+            {{grafico}}
+          </div>
+          <img class="candy-portada" src="{{root}}assets/candy.svg" alt="{{hero.mascotAlt}}">
+          <div class="bocadillo">{{hero.bubble}}</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="bloque" id="features">
+      <div class="contenedor">
+        <div class="titulo-seccion">
+          <h2>{{features.title}}</h2>
+          <p>{{features.subtitle}}</p>
+        </div>
+        <div class="rejilla">
+          <article class="tarjeta"><div class="icono c1">✏️</div><h3>{{f1.t}}</h3><p>{{f1.d}}</p></article>
+          <article class="tarjeta"><div class="icono c2">📊</div><h3>{{f2.t}}</h3><p>{{f2.d}}</p></article>
+          <article class="tarjeta"><div class="icono c3">🔎</div><h3>{{f3.t}}</h3><p>{{f3.d}}</p></article>
+          <article class="tarjeta"><div class="icono c4">🧪</div><h3>{{f4.t}}</h3><p>{{f4.d}}</p></article>
+          <article class="tarjeta"><div class="icono c5">🔔</div><h3>{{f5.t}}</h3><p>{{f5.d}}</p></article>
+          <article class="tarjeta"><div class="icono c1">🪟</div><h3>{{f6.t}}</h3><p>{{f6.d}}</p></article>
+          <article class="tarjeta"><div class="icono c2">⏪</div><h3>{{f7.t}}</h3><p>{{f7.d}}</p></article>
+          <article class="tarjeta"><div class="icono c3">🌍</div><h3>{{f8.t}}</h3><p>{{f8.d}}</p></article>
+          <article class="tarjeta"><div class="icono c4">💾</div><h3>{{f9.t}}</h3><p>{{f9.d}}</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="bloque" id="how">
+      <div class="contenedor">
+        <div class="titulo-seccion">
+          <h2>{{how.title}}</h2>
+          <p>{{how.subtitle}}</p>
+        </div>
+        <div class="pasos">
+          <article class="tarjeta paso"><h3>{{s1.t}}</h3><p>{{s1.d}}</p></article>
+          <article class="tarjeta paso"><h3>{{s2.t}}</h3><p>{{s2.d}}</p></article>
+          <article class="tarjeta paso"><h3>{{s3.t}}</h3><p>{{s3.d}}</p></article>
+          <article class="tarjeta paso"><h3>{{s4.t}}</h3><p>{{s4.d}}</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="bloque">
+      <div class="contenedor">
+        <div class="franja">
+          <div class="candado" aria-hidden="true">🔐</div>
+          <div>
+            <h2>{{privacy.title}}</h2>
+            <p>{{privacy.text}}</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="bloque" id="faq">
+      <div class="contenedor">
+        <div class="titulo-seccion"><h2>{{faq.title}}</h2></div>
+        <div class="preguntas">
+          <details class="pregunta"><summary>{{q1.q}}</summary><p>{{q1.a}}</p></details>
+          <details class="pregunta"><summary>{{q2.q}}</summary><p>{{q2.a}}</p></details>
+          <details class="pregunta"><summary>{{q3.q}}</summary><p>{{q3.a}}</p></details>
+          <details class="pregunta"><summary>{{q4.q}}</summary><p>{{q4.a}}</p></details>
+          <details class="pregunta"><summary>{{q5.q}}</summary><p>{{q5.a}}</p></details>
+        </div>
+      </div>
+    </section>
+
+    <section class="bloque final">
+      <div class="contenedor">
+        <div class="tarjeta">
+          <img src="{{root}}assets/candy.svg" alt="">
+          <h2>{{cta.title}}</h2>
+          <p>{{cta.text}}</p>
+          <div class="acciones">
+            <a class="boton principal" href="{{download}}">⬇️ {{hero.download}}</a>
+            <a class="boton secundario" href="{{github}}">⭐ {{cta.star}}</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="pie">
+    <div class="contenedor">
+      <p>💗 {{footer.made}}</p>
+      <p>{{footer.license}} · <a href="{{github}}">GitHub</a></p>
+      <p>{{footer.disclaimer}}</p>
+    </div>
+  </footer>
+
+  <script>window.VL_IDIOMAS = {{suggestions}}; window.VL_IDIOMA = "{{lang}}"; window.VL_RAIZ = "{{root}}";</script>
+  <script src="{{root}}assets/app.js" defer></script>
+</body>
+</html>
